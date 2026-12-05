@@ -44,6 +44,17 @@ This project was a valuable opportunity to gain practical experience in frontend
 
 This project marks the beginning of my practical journey as a Software Engineer Intern, helping me develop my frontend development skills and gain hands-on industry experience.
 
+
+
+# 🍰 Sweet Crumb Bakery – Static Website
+
+### My First Static Website Project During My Internship
+
+🌐 **Live Website:** [Visit Sweet Crumb Bakery](https://devindibhagya.github.io/Sweet-Crumb-Bakery-Static-Website/)
+
+💻 **GitHub Repository:** [View Source Code](https://github.com/devindibhagya/Sweet-Crumb-Bakery-Static-Website)
+
+
 ## 👩‍💻 Developer
 
 **Bhagya Devindi**
